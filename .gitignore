@@ -11,3 +11,5 @@ dist/
 *.suo
 TestResults/
 coverage/
+src/backend/Starter.Bff/wwwroot/
+.copilot-azure/

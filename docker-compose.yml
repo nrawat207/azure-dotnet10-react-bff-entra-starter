@@ -9,5 +9,6 @@ services:
       AzureAd__TenantId: ${ENTRA_TENANT_ID}
       AzureAd__ClientId: ${ENTRA_CLIENT_ID}
       AzureAd__ClientSecret: ${ENTRA_CLIENT_SECRET}
-      AzureAd__CallbackPath: /signin-oidc
-      Bff__CookieName: starter.bff
+      AzureAd__CallbackPath: ${ENTRA_CALLBACK_PATH:-/signin-oidc}
+      Bff__CookieName: ${COOKIE_NAME:-starter.bff}
+      ReverseProxy__Clusters__sample-api__Destinations__sample-api-destination__Address: ${DOWNSTREAM_API_URL:-https://localhost:7443/}

@@ -2,6 +2,6 @@
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY src/frontend/starter-web/package*.json ./
-RUN npm install
+RUN npm ci
 COPY src/frontend/starter-web/ ./
 RUN npm run build
